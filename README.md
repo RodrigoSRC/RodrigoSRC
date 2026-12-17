@@ -1,95 +1,100 @@
-# Rodrigo Simões
+<p align="center">
+  <img src="assets/arcade-banner.png" width="100%" alt="Ilustração em pixel art de um terminal retrô, uma guitarra e um controle de videogame, com o Rio à noite ao fundo">
+</p>
 
-**Desenvolvedor Full Stack · TypeScript, React e Node.js**
+<h1 align="center">Rodrigo Simões</h1>
 
-Desenvolvo aplicações web, APIs e integrações, com experiência em equipes de desenvolvimento e projetos freelance. Trabalho com interfaces, regras de negócio e dados, do entendimento dos requisitos à entrega.
+<p align="center">
+  <strong>Desenvolvedor Full Stack</strong><br>
+  Aplicações web, APIs e integrações<br>
+  Rio de Janeiro, Brasil · atuação remota
+</p>
 
-**Disponível para oportunidades CLT/PJ e projetos freelance.**<br>
-Rio de Janeiro, Brasil · atuação remota
+<p align="center">
+  <a href="https://rodrigodev-portfolio.vercel.app/pt"><kbd>Portfólio</kbd></a>
+  <a href="#projetos-em-destaque"><kbd>Projetos</kbd></a>
+  <a href="https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_PTBR.pdf"><kbd>Currículo PT</kbd></a>
+  <a href="https://www.linkedin.com/in/rodrigo-simoes-dev/"><kbd>LinkedIn</kbd></a>
+  <a href="mailto:rodrigosimoesdev@hotmail.com"><kbd>E-mail</kbd></a>
+</p>
 
-[Portfólio PT](https://rodrigodev-portfolio.vercel.app/pt) ·
-[Portfolio EN](https://rodrigodev-portfolio.vercel.app/en) ·
-[Currículo PT](https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_PTBR.pdf) ·
-[Résumé EN](https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_EN.pdf) ·
-[LinkedIn](https://www.linkedin.com/in/rodrigo-simoes-dev/)
+<p align="center">
+  <strong>Aberto a vagas CLT/PJ e projetos freelance</strong><br>
+  <a href="https://rodrigodev-portfolio.vercel.app/en">English portfolio</a> ·
+  <a href="https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_EN.pdf">Résumé EN</a>
+</p>
 
-## Experiência profissional
+## Sobre mim
 
-- **Gipyware — Desenvolvedor Full Stack:** desenvolvimento e manutenção de aplicações web e integrações, com colaboração em equipe, testes e documentação técnica.
-- **LQ Desenvolvimento de Sistemas — Desenvolvedor Full Stack Júnior:** aplicações web e mobile com NestJS, Next.js e React Native, incluindo interfaces administrativas e integração com bancos de dados.
+Trabalho com TypeScript da interface à regra de negócio. Tenho experiência com aplicações web e mobile, painéis administrativos e integração de serviços. Como freelancer, converso direto com o cliente para definir o escopo e acompanhar a entrega.
 
-Curso Bacharelado em Ciência da Computação na UniCesumar e concluí a formação em Desenvolvimento Full Stack da Kenzie Academy Brasil.
+Fora do código, curto rock, anime, jogos online e coisas retrô.
 
-## Freelance e entrega para cliente
+## Projetos em destaque
 
-Atuo como freelancer desde 2024, desenvolvendo sites institucionais, landing pages e sistemas personalizados. Alinho requisitos, acompanho ajustes e comunico o andamento diretamente com clientes.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>FREELANCE · SITE PUBLICADO</sub><br>
+      <strong><a href="https://justcoldair.com/">Just Cold Air</a></strong><br>
+      Criei e atualizei o site de uma empresa de climatização, com páginas de serviços e caminhos para pedir orçamento.
+    </td>
+    <td width="50%" valign="top">
+      <sub>DESAFIO TÉCNICO · FULL STACK</sub><br>
+      <strong><a href="https://github.com/RodrigoSRC/testeAeroScan">AeroScan</a></strong><br>
+      Painel e API para agrupar alertas de drones, calcular prioridades e validar mudanças de status.<br>
+      <sub>React · NestJS · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>DESAFIO TÉCNICO · BACKEND</sub><br>
+      <strong><a href="https://github.com/RodrigoSRC/TesteBeTalent">BeTalent</a></strong><br>
+      API de pagamentos com gateways de teste, tentativas por prioridade, fallback e testes funcionais.<br>
+      <sub>AdonisJS · MySQL · Japa</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub>DESAFIO TÉCNICO · IA LOCAL</sub><br>
+      <strong><a href="https://github.com/RodrigoSRC/fullstack-engineer-test">Chat com IA · Gipyware</a></strong><br>
+      Chat com histórico de conversas, modelo local e ferramenta de busca na web.<br>
+      <sub>Next.js · Prisma · LangChain · Ollama</sub>
+    </td>
+  </tr>
+</table>
 
-**[Just Cold Air](https://justcoldair.com/)**<br>
-Criação e atualização do site institucional de uma empresa de climatização na Flórida, com apresentação de serviços e caminhos para orçamento e contato.
+<details>
+<summary>Mais desafios técnicos</summary>
 
-Posso ajudar com aplicações web, painéis administrativos, APIs, integrações e automações.
+- [Vituax](https://github.com/RodrigoSRC/TestTecVix/tree/release) — contribuições em autenticação, permissões e cadastros numa aplicação de gestão de máquinas virtuais.
+- [Devnology](https://github.com/RodrigoSRC/TesteTraineeCrawler) — crawler de livros em TypeScript com exportação JSON/CSV e PostgreSQL opcional.
+- [Cercle](https://github.com/RodrigoSRC/test-devjr-fullstack-cercle/tree/feat/resale-cancel-order-item) — implementação em Go para devolução de itens de pedido, na branch da entrega.
 
-## Desafios técnicos selecionados
-
-Os projetos abaixo foram desenvolvidos em processos seletivos.
-
-### [AeroScan — triagem de ocorrências](https://github.com/RodrigoSRC/testeAeroScan)
-
-Interface de triagem integrada à API, com agrupamento de alertas, cálculo de prioridade e validação das mudanças de status.
-
-**React · NestJS · MongoDB · TypeScript**
-
-### [BeTalent — API de pagamentos multi-gateway](https://github.com/RodrigoSRC/TesteBeTalent)
-
-Processamento com gateways de teste, tentativas por prioridade, fallback automático e testes funcionais.
-
-**AdonisJS · TypeScript · MySQL · Japa**
-
-### [Gipyware — desafio técnico de chat com IA](https://github.com/RodrigoSRC/fullstack-engineer-test)
-
-Chat com histórico persistido, modelo local e ferramenta de busca na web.
-
-**Next.js · Prisma/MySQL · LangChain · Ollama**
-
-### [Vituax — gestão de máquinas virtuais](https://github.com/RodrigoSRC/TestTecVix/tree/release)
-
-Evolução de uma aplicação fornecida no desafio, com implementações de autenticação, permissões, cadastros e interface. Minha entrega está na branch `release`.
-
-**React · TypeScript · Express · Prisma/MySQL**
-
-Outros desafios:
-[Devnology — crawler e automação](https://github.com/RodrigoSRC/TesteTraineeCrawler) ·
-[Cercle — devolução de itens em Go](https://github.com/RodrigoSRC/test-devjr-fullstack-cercle/tree/feat/resale-cancel-order-item)
+</details>
 
 ## Stack principal
 
-- **Interfaces:** React, Next.js e React Native.
-- **APIs:** Node.js, NestJS e Express.
-- **Dados:** PostgreSQL, MySQL, MongoDB e Prisma.
-- **Qualidade e entrega:** testes automatizados, Git, Docker e Docker Compose.
+<kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>PostgreSQL</kbd> <kbd>Docker</kbd>
 
-Os projetos públicos também demonstram uso de Go, automação com Playwright e integração com IA usando LangChain e Ollama.
+Também trabalho com React Native, Prisma, MySQL, MongoDB e testes automatizados. Nos projetos públicos, você encontra exemplos de automação com Playwright, APIs em Go e integração com IA local.
+
+## Experiência profissional
+
+- **Gipyware · Desenvolvedor Full Stack** — desenvolvimento e manutenção de aplicações web e integrações, com testes e documentação em equipe.
+- **LQ Desenvolvimento de Sistemas · Desenvolvedor Full Stack Júnior** — aplicações web e mobile com NestJS, Next.js e React Native, incluindo painéis administrativos.
+- **Freelance · desde 2024** — sites institucionais e sistemas personalizados, com acompanhamento direto de clientes.
+
+Curso Ciência da Computação na UniCesumar e concluí a formação Full Stack da Kenzie Academy Brasil.
 
 ## Contato
 
-Está contratando ou precisa desenvolver um projeto?
-
-[E-mail](mailto:rodrigosimoesdev@hotmail.com) ·
-[WhatsApp](https://wa.me/5521990312932) ·
-[LinkedIn](https://www.linkedin.com/in/rodrigo-simoes-dev/)
+Para vagas, projetos ou uma conversa sobre tecnologia, me chame por [WhatsApp](https://wa.me/5521990312932), [e-mail](mailto:rodrigosimoesdev@hotmail.com) ou [LinkedIn](https://www.linkedin.com/in/rodrigo-simoes-dev/).
 
 <details>
 <summary>English overview</summary>
 
-I'm a full stack developer based in Rio de Janeiro, Brazil. I build web applications, APIs and integrations with JavaScript and TypeScript, with experience in development teams and freelance projects.
+I'm a full stack developer based in Rio de Janeiro, Brazil. I build web applications, APIs and integrations with TypeScript, React and Node.js. I'm open to full-time roles, contract work and freelance projects.
 
-I'm available for full-time roles, contract work and freelance projects. My public repositories include technical challenges in full stack development, automation and AI integration.
-
-[Portfolio in English](https://rodrigodev-portfolio.vercel.app/en) ·
-[Résumé in English](https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_EN.pdf) ·
-[Email](mailto:rodrigosimoesdev@hotmail.com)
-
-English: technical proficiency.
+[Portfolio](https://rodrigodev-portfolio.vercel.app/en) · [Résumé](https://rodrigodev-portfolio.vercel.app/cv/RodrigoSimoes_CV_EN.pdf)
 
 </details>
 
